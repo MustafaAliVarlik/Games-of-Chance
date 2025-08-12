@@ -1,0 +1,32 @@
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\bin\Debug\Kumarhane.exe.config
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\bin\Debug\Kumarhane.exe
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\bin\Debug\Kumarhane.pdb
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\bin\Debug\Kumarhane.xml
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.vbproj.AssemblyReference.cache
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Form1.resources
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Resources.resources
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.vbproj.GenerateResource.cache
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.vbproj.CoreCompileInputs.cache
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.exe
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.xml
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.pdb
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.exe.config
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Rulet.resources
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Zar.resources
+C:\Users\MustafaVarlik\Desktop\Ders Notlari\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Slot.resources
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\bin\Debug\Kumarhane.exe.config
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\bin\Debug\Kumarhane.exe
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\bin\Debug\Kumarhane.pdb
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\bin\Debug\Kumarhane.xml
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.vbproj.AssemblyReference.cache
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.exe.config
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Form1.resources
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Resources.resources
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Rulet.resources
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Slot.resources
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.Zar.resources
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.vbproj.GenerateResource.cache
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.vbproj.CoreCompileInputs.cache
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.exe
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.xml
+C:\Users\Mustafa\Desktop\Kumarhane\Kumarhane\obj\Debug\Kumarhane.pdb

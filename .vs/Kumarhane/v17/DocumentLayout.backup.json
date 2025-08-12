@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|c:\\users\\mustafa\\desktop\\kumarhane\\kumarhane\\rulet.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|solutionrelative:kumarhane\\rulet.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|C:\\Users\\Mustafa\\Desktop\\Kumarhane\\kumarhane\\rulet.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|solutionrelative:kumarhane\\rulet.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|C:\\Users\\Mustafa\\Desktop\\Kumarhane\\kumarhane\\zar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|solutionrelative:kumarhane\\zar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|C:\\Users\\Mustafa\\Desktop\\Kumarhane\\kumarhane\\zar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|solutionrelative:kumarhane\\zar.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|C:\\Users\\Mustafa\\Desktop\\Kumarhane\\kumarhane\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|solutionrelative:kumarhane\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|C:\\Users\\Mustafa\\Desktop\\Kumarhane\\kumarhane\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|solutionrelative:kumarhane\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|C:\\Users\\Mustafa\\Desktop\\Kumarhane\\kumarhane\\slot.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|solutionrelative:kumarhane\\slot.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|C:\\Users\\Mustafa\\Desktop\\Kumarhane\\kumarhane\\slot.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{4F6D621F-36DA-4782-B96E-C727A8C2C4AD}|Kumarhane\\Kumarhane.vbproj|solutionrelative:kumarhane\\slot.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rulet.vb",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Rulet.vb",
+              "RelativeDocumentMoniker": "Kumarhane\\Rulet.vb",
+              "ToolTip": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Rulet.vb",
+              "RelativeToolTip": "Kumarhane\\Rulet.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T18:47:55.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Slot.vb",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Slot.vb",
+              "RelativeDocumentMoniker": "Kumarhane\\Slot.vb",
+              "ToolTip": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Slot.vb",
+              "RelativeToolTip": "Kumarhane\\Slot.vb",
+              "ViewState": "AgIAADgAAAAAAAAAAAAUwEkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T20:48:33.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Zar.vb",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Zar.vb",
+              "RelativeDocumentMoniker": "Kumarhane\\Zar.vb",
+              "ToolTip": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Zar.vb",
+              "RelativeToolTip": "Kumarhane\\Zar.vb",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwDIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T18:55:07.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Form1.vb",
+              "RelativeDocumentMoniker": "Kumarhane\\Form1.vb",
+              "ToolTip": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Form1.vb",
+              "RelativeToolTip": "Kumarhane\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T17:10:29.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Slot.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Slot.vb",
+              "RelativeDocumentMoniker": "Kumarhane\\Slot.vb",
+              "ToolTip": "C:\\Users\\MustafaVarlik\\Desktop\\Ders Notlari\\Kumarhane\\Kumarhane\\Slot.vb [Design]",
+              "RelativeToolTip": "..\\..\\..\\MustafaVarlik\\Desktop\\Ders Notlari\\Kumarhane\\Kumarhane\\Slot.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T17:16:05.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Rulet.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Rulet.vb",
+              "RelativeDocumentMoniker": "Kumarhane\\Rulet.vb",
+              "ToolTip": "C:\\Users\\MustafaVarlik\\Desktop\\Ders Notlari\\Kumarhane\\Kumarhane\\Rulet.vb [Design]",
+              "RelativeToolTip": "..\\..\\..\\MustafaVarlik\\Desktop\\Ders Notlari\\Kumarhane\\Kumarhane\\Rulet.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T17:15:54.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Zar.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Zar.vb",
+              "RelativeDocumentMoniker": "Kumarhane\\Zar.vb",
+              "ToolTip": "C:\\Users\\MustafaVarlik\\Desktop\\Ders Notlari\\Kumarhane\\Kumarhane\\Zar.vb [Design]",
+              "RelativeToolTip": "..\\..\\..\\MustafaVarlik\\Desktop\\Ders Notlari\\Kumarhane\\Kumarhane\\Zar.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T17:10:22.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Mustafa\\Desktop\\Kumarhane\\Kumarhane\\Form1.vb",
+              "RelativeDocumentMoniker": "Kumarhane\\Form1.vb",
+              "ToolTip": "C:\\Users\\MustafaVarlik\\Desktop\\Ders Notlari\\Kumarhane\\Kumarhane\\Form1.vb [Design]",
+              "RelativeToolTip": "..\\..\\..\\MustafaVarlik\\Desktop\\Ders Notlari\\Kumarhane\\Kumarhane\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-15T17:09:57.895Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
